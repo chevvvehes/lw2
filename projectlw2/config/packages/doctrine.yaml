@@ -1,0 +1,8 @@
+doctrine:
+    dbal:
+        url: '%env(resolve:DATABASE_URL)%'
+
+when@test:
+    doctrine:
+        dbal:
+            dbname_suffix: '_test'
